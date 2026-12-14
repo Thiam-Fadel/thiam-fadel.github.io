@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="us">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokemon List</title>
+<style>
+li {
+    margin-bottom: 10px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+img {
+    width: 50px;
+}
+</style>
+</head>
+<body>
+<header></header>
+<section></section>
+
+<script>
+async function populate() {
+    const requestURL = 'https://raw.githubusercontent.com/Purukitto/pokemon-data.json/refs/heads/master/pokedex.json';
+    const response = await fetch(requestURL);
+    const pokemonList = await response.json();
+    populatePokemon(pokemonList);
+}
+
+function populatePokemon(pokemonList) {
+    const header = document.querySelector('header');
+    const myH1 = document.createElement('h1');
+    myH1.textContent = "Pokémon List";
+    header.appendChild(myH1);
+
+    const myList = document.createElement('ul');
+
+    for (const pokemon of pokemonList) {
+        const myItem = document.createElement('li');
+        const img = document.createElement('img');
+        let id = pokemon.id.toString().padStart(3, '0');
+        img.src= pokemon.image.thumbnail;
+        img.alt = pokemon.name.english;
+        myItem.innerHTML = `<b>ID:</b> #${pokemon.id} - <b>Name:</b> ${pokemon.name.english}`;
+        myItem.prepend(img);
+        myList.appendChild(myItem);
+    }
+
+    document.querySelector('section').appendChild(myList);
+}
+
+populate();
+</script>
+</body>
+</html>

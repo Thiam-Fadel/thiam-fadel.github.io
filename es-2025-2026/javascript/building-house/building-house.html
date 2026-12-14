@@ -1,0 +1,192 @@
+<style>
+body {
+  font: 1.1em / 1.5 system-ui;
+  width: clamp(480px, 90%, 1200px);
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.5em;
+}
+
+h2 {
+  font-size: 1.3em;
+}
+
+form div {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+label[for],
+select {
+  flex: 1;
+}
+
+#output {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 50px;
+}
+
+#output article {
+  padding: 0 20px;
+  background-color: #efefef;
+  border: 2px solid #cccccc;
+  border-radius: 10px;
+}
+
+#output ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+</style>
+<h1>House search</h1>
+<p>
+  Search for houses for sale. You can filter your search by street, number of
+  bedrooms, and number of bathrooms, or just submit the search with no filters
+  to display all available properties.
+</p>
+<form>
+  <div>
+    <label for="choose-street">Street:</label>
+    <select id="choose-street" name="choose-street">
+      <option value="">No street selected</option>
+    </select>
+  </div>
+  <div>
+    <label for="choose-bedrooms">Number of bedrooms:</label>
+    <select id="choose-bedrooms" name="choose-bedrooms">
+      <option value="">Any number of bedrooms</option>
+    </select>
+  </div>
+  <div>
+    <label for="choose-bathrooms">Number of bathrooms:</label>
+    <select id="choose-bathrooms" name="choose-bathrooms">
+      <option value="">Any number of bathrooms</option>
+    </select>
+  </div>
+  <div>
+    <button>Search for houses</button>
+  </div>
+</form>
+<p id="result-count">Results returned: 0</p>
+<section id="output"></section>
+<script>
+  const streetSelect = document.getElementById("choose-street");
+const bedroomSelect = document.getElementById("choose-bedrooms");
+const bathroomSelect = document.getElementById("choose-bathrooms");
+const form = document.querySelector("form");
+const resultCount = document.getElementById("result-count");
+const output = document.getElementById("output");
+
+let houses;
+
+
+function fetchHouseData() {
+  fetch("https://mdn.github.io/shared-assets/misc/houses.json")
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error(`HTTP error: ${response.status}`);
+      }
+
+      return response.json();
+    })
+    .then((json) => {
+      houses = json;
+      initializeForm();
+    });
+}
+
+function initializeForm() {
+  const streetArray = [];
+  for (let house of houses) {
+    if (!streetArray.includes(house.street)) {
+      streetArray.push(house.street);
+      streetSelect.appendChild(document.createElement("option")).textContent =
+        house.street;
+    }
+  }
+
+  const largestBedrooms = houses.reduce(
+    (largest, house) => (house.bedrooms > largest ? house.bedrooms : largest),
+    houses[0].bedrooms,
+  );
+  let i = 1;
+  while (i <= largestBedrooms) {
+    bedroomSelect.appendChild(document.createElement("option")).textContent = i;
+    i++;
+  }
+
+  const largestBathrooms = houses.reduce(
+    (largest, house) => (house.bathrooms > largest ? house.bathrooms : largest),
+    houses[0].bathrooms,
+  );
+  let j = 1;
+  while (j <= largestBathrooms) {
+    bathroomSelect.appendChild(document.createElement("option")).textContent =
+      j;
+    j++;
+  }
+}
+
+
+function renderHouses(e) {
+
+  e.preventDefault();
+
+  const filteredHouses = houses.filter((house) => {
+  
+    const test = (streetSelect.value === "" ||
+                  house.street === streetSelect.value) &&
+                 (bedroomSelect.value === "" ||
+                  String(house.bedrooms) === bedroomSelect.value) &&
+                 (bathroomSelect.value === "" ||
+                  String(house.bathrooms) === bathroomSelect.value);
+    return test;
+  });
+
+ 
+  resultCount.textContent = `Results returned: ${filteredHouses.length}`;
+
+
+  output.innerHTML = "";
+
+
+  function renderHouse(house) {
+  
+    let totalArea = 0;
+    const keys = Object.keys(house.room_sizes);
+    for (let key of keys) {
+      totalArea += house.room_sizes[key];
+    }
+
+    const articleElem = document.createElement("article");
+    articleElem.appendChild(document.createElement("h2")).textContent =
+      `${house.house_number} ${house.street}`;
+    const listElem = document.createElement("ul");
+    listElem.appendChild(document.createElement("li")).textContent =
+      `🛏️ Bedrooms: ${house.bedrooms}`;
+    listElem.appendChild(document.createElement("li")).textContent =
+      `🛀 Bathrooms: ${house.bathrooms}`;
+    listElem.appendChild(document.createElement("li")).textContent =
+      `Room area: ${totalArea}m²`;
+    listElem.appendChild(document.createElement("li")).textContent =
+      `Price: £${house.price}`;
+    articleElem.appendChild(listElem);
+    output.appendChild(articleElem);
+  }
+
+  for (let house of filteredHouses) {
+    renderHouse(house);
+  }
+}
+form.addEventListener("submit", renderHouses);
+
+fetchHouseData();
+</script>

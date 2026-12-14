@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: #f1f4f8;
+    color: #222;
+}
+
+.contenitore {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 28px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000018;
+}
+
+h1 {
+    margin-top: 0;
+    color: #214b78;
+}
+
+p {
+    color: #555;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 14px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.sesso {
+    margin: 14px 0 0;
+    padding: 0;
+    border: 0;
+}
+
+.sesso legend {
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.sesso-opzioni {
+    display: flex;
+    gap: 20px;
+}
+
+.sesso-opzione {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.sesso-opzione input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    accent-color: #214b78;
+}
+
+input[readonly] {
+    background: #eeeeee;
+}
+
+button {
+    margin-top: 24px;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background: #214b78;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #173657;
+}

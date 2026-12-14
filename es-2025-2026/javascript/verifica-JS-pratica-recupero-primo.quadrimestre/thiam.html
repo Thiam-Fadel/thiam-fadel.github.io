@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<title>Generatore di storia</title>
+
+<style>
+  body {
+    font: 1.2em / 1.5 system-ui;
+    margin: 0 auto;
+    width: 500px;
+  }
+
+  fieldset { border: 0; }
+
+  fieldset, legend {
+    padding: 0;
+    margin: 0;
+  }
+
+  input[type="text"],
+  input[type="number"] {
+    margin-top: 5px;
+    padding: 5px;
+    width: 50%;
+    display: block;
+  }
+
+  div, fieldset { margin-top: 20px; }
+
+  p {
+    margin-top: 10px;
+    background: #ffc125;
+    padding: 20px;
+    visibility: hidden;
+    transition: background-color 0.3s, font-size 0.3s;
+  }
+</style>
+</head>
+
+<body>
+
+<div>
+  <label for="custom-name">Enter custom name:</label>
+  <input id="custom-name" type="text" />
+</div>
+
+<fieldset>
+  <legend>Choose locale:</legend>
+  <label>US</label>
+  <input id="us" type="radio" name="uk-us" checked>
+  <label>UK</label>
+  <input id="uk" type="radio" name="uk-us">
+  <label>IT</label>
+  <input id="it" type="radio" name="uk-us">
+</fieldset>
+
+<div>
+  <label>Font family:</label>
+  <select id="font-family">
+    <option>Arial</option>
+    <option>Georgia</option>
+    <option>Verdana</option>
+    <option>Courier New</option>
+    <option>Times New Roman</option>
+    <option>Tahoma</option>
+  </select>
+</div>
+
+<div>
+  <label>Font size:</label>
+  <select id="font-size"></select>
+</div>
+
+<div>
+  <label>Font style:</label><br>
+  <label><input type="checkbox" id="bold"> Bold</label>
+  <label><input type="checkbox" id="italic"> Italic</label>
+  <label><input type="checkbox" id="underline"> Underline</label>
+</div>
+
+<button onclick="generateStory()">Generate story</button>
+
+<p class="story"></p>
+
+<script>
+const customName = document.getElementById("custom-name");
+const story = document.querySelector(".story");
+const fontFamily = document.getElementById("font-family");
+const fontSize = document.getElementById("font-size");
+
+for (let i = 9; i <= 24; i++) {
+  fontSize.innerHTML += `<option value="${i}">${i}px</option>`;
+}
+fontSize.value = 20;
+
+function randomValueFromArray(arr) {
+  return arr[Math.floor(Math.random() * arr.length)];
+}
+
+function generateStory() {
+
+  let character, place, event, text;
+
+  if (document.getElementById("us").checked) {
+    if (customName.value === "") customName.value = "Bruce";
+
+    const characters = ["Willy the Goblin", "Big Daddy", "Father Christmas"];
+    const places = ["the soup kitchen", "Disneyland", "the White House"];
+    const events = [
+      "spontaneously combusted",
+      "melted into a puddle on the sidewalk",
+      "turned into a slug and slithered away"
+    ];
+
+    character = randomValueFromArray(characters);
+    place = randomValueFromArray(places);
+    event = randomValueFromArray(events);
+
+    text = `It was 94 Fahrenheit outside, so 
+      <span class="var">${character}</span> went for a walk.
+      When they got to <span class="var">${place}</span>, they stared in horror,
+      then <span class="var">${event}</span>.
+      <span class="var">${customName.value}</span> saw everything but was not surprised —
+      <span class="var">${character}</span> weighs 300 pounds, and it was a hot day.`;
+  }
+
+  if (document.getElementById("uk").checked) {
+    if (customName.value === "") customName.value = "William";
+
+    character = randomValueFromArray(["Willy the Goblin","Big Daddy","Father Christmas"]);
+    place = randomValueFromArray(["the soup kitchen","Disneyland","the White House"]);
+    event = randomValueFromArray([
+      "spontaneously combusted",
+      "melted into a puddle on the pavement",
+      "turned into a slug and slithered away"
+    ]);
+
+    text = `It was 34 Celsius outside, so 
+      <span class="var">${character}</span> went for a walk.
+      When they arrived at <span class="var">${place}</span>, they stared in horror,
+      then <span class="var">${event}</span>.
+      <span class="var">${customName.value}</span> saw everything but was not surprised —
+      <span class="var">${character}</span> weighs 136 kg, and it was a hot day.`;
+  }
+
+  if (document.getElementById("it").checked) {
+    if (customName.value === "") customName.value = "Pippo";
+
+    character = randomValueFromArray(["Bonaventura","Pluto","Cenerentola"]);
+    place = randomValueFromArray(["Gorizia","Monfalcone","Pordenone"]);
+    event = randomValueFromArray([
+      "è esploso spontaneamente",
+      "si è sciolto in una pozza sul marciapiede",
+      "si è trasformato in una lumaca ed è scivolato via"
+    ]);
+
+    text = `C’erano 34 gradi fuori, così 
+      <span class="var">${character}</span> è andato a fare una passeggiata.
+      Quando è arrivato a <span class="var">${place}</span>, ha guardato con orrore,
+      poi <span class="var">${event}</span>.
+      <span class="var">${customName.value}</span> ha visto tutto ma non è rimasto sorpreso —
+      <span class="var">${character}</span> pesa 136 kg, ed era una giornata calda.`;
+  }
+
+  story.innerHTML = text;
+  story.style.visibility = "visible";
+  applyFont();
+}
+
+function applyFont() {
+  story.style.fontFamily = fontFamily.value;
+  story.style.fontSize = fontSize.value + "px";
+
+  document.querySelectorAll(".var").forEach(el => {
+    el.style.fontWeight = bold.checked ? "bold" : "normal";
+    el.style.fontStyle = italic.checked ? "italic" : "normal";
+    el.style.textDecoration = underline.checked ? "underline" : "none";
+  });
+}
+
+document.querySelectorAll('input[name="uk-us"]').forEach(r =>
+  r.addEventListener("change", () => {
+    customName.value = "";
+    generateStory();
+  })
+);
+
+fontFamily.addEventListener("change", applyFont);
+fontSize.addEventListener("change", applyFont);
+bold.addEventListener("change", applyFont);
+italic.addEventListener("change", applyFont);
+underline.addEventListener("change", applyFont);
+
+generateStory();
+</script>
+
+</body>
+</html>

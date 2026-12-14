@@ -1,0 +1,83 @@
+6b5d41e - Thiam Fadel, Tue Nov 17 08:51:53 2026 +0100 : Sistemato il file README.md
+fed946c - Thiam Fadel, Tue Nov 17 08:07:10 2026 +0100 : Completato il TECHNICAL_REPORT.md
+bf143c0 - Thiam Fadel, Thu Nov 12 09:44:45 2026 +0100 : Completato parte del TECHNICAL_REPORT.md
+ee8035c - Thiam Fadel, Tue Nov 10 08:44:35 2026 +0100 : Ordinaria amministrazione.
+b8bf1f7 - Thiam Fadel, Tue Nov 10 08:43:58 2026 +0100 : Iniziata la documentazione del progetto.
+fea468a - Thiam Fadel, Thu Nov 5 09:39:04 2026 +0100 : Spostati gli esercizi dell'anno scorso e creata la cartella URF.
+a2a8121 - Thiam Fadel, Thu Nov 5 09:08:41 2026 +0100 : Sostituito il menu a tendina del sesso con una checkbox.
+0c2e99a - Thiam Fadel, Thu Nov 5 09:06:29 2026 +0100 : Aggiunto il request-method POST al form.
+53bd7e3 - Thiam Fadel, Tue Nov 3 08:03:52 2026 +0100 : Debugging.
+5f2682a - Thiam Fadel, Fri Oct 23 13:05:56 2026 +0200 : Last version.
+a08e2b2 - Thiam Fadel, Fri Oct 23 13:02:49 2026 +0200 : Versione completa (senza IA)
+735ebb5 - Thiam Fadel, Fri Oct 23 12:43:48 2026 +0200 : Completato l'esercizio sui form
+9f12918 - Thiam Fadel, Fri Oct 23 12:17:49 2026 +0200 : Uniti form.php e action.php in form_client.php
+8671b15 - Thiam Fadel, Fri Oct 23 12:09:17 2026 +0200 : Sistemi
+9fdd121 - Thiam Fadel, Fri Oct 23 12:02:58 2026 +0200 : Ordinaria amministrazione del repository.
+8cbb879 - Thiam Fadel, Thu Oct 22 10:53:20 2026 +0200 : Sincronizzazione
+633809f - Thiam Fadel, Thu Oct 22 10:47:38 2026 +0200 : Sincronizzazione
+b92f0f9 - Thiam Fadel, Tue Oct 20 08:46:46 2026 +0200 : Corretto action.php
+def5b6f - Thiam Fadel, Fri Oct 16 09:43:59 2026 +0200 : Commit.
+8206647 - Thiam Fadel, Fri Oct 16 09:32:47 2026 +0200 : Compleatato l'esercizio.
+61bcbe8 - Thiam Fadel, Fri Oct 16 09:28:08 2026 +0200 : Cambiato il nome del file da processo ad action.
+9809c2f - Thiam Fadel, Thu Oct 15 09:35:42 2026 +0200 : Creata cartella esercizi PhP
+5c56735 - Thiam Fadel, Thu Oct 15 09:35:02 2026 +0200 : Aggiunto l'esercizio sui form in php
+d9329ed - Thiam Fadel, Wed May 13 12:25:05 2026 +0200 : Inseriti gli esercizi sul massimo divisore ordine.
+d2c925b - Thiam Fadel, Mon May 11 11:25:04 2026 +0200 : Aggiunto l'esercizio sui divisori.
+7643dc0 - Thiam Fadel, Wed May 6 12:33:12 2026 +0200 : Creata la cartella con gli esercizi sequenziali.
+d9a5cc1 - Thiam Fadel, Wed May 6 12:14:05 2026 +0200 : Inseriti la somma parallela e sequenziale.
+40cb7b0 - Thiam Fadel, Wed May 6 12:07:38 2026 +0200 : Sincronizzazione.
+4217904 - Thiam Fadel, Mon Apr 27 11:43:27 2026 +0200 : Verifica pratica.
+944f3f1 - Thiam Fadel, Mon Apr 20 11:39:30 2026 +0200 : Aggiunto .vscode tra i .gitignore.
+4cc85a5 - Thiam Fadel, Mon Apr 20 11:36:18 2026 +0200 : Completato il primo esercizio di ricerca numero.
+d48044d - Thiam Fadel, Wed Apr 15 12:11:17 2026 +0200 : Aggiunti i nuovi codici da copiare e incollare.
+1bac79c - Thiam Fadel, Wed Mar 25 12:28:01 2026 +0100 :     Aggiunti gli ultimi esercizi sui package.
+db87f0a - Thiam Fadel, Mon Mar 16 11:45:00 2026 +0100 : commit.
+61c6ee0 - Thiam Fadel, Mon Mar 16 11:44:18 2026 +0100 : Aggiunti i package della cartella mt.
+78d53f1 - Thiam-Fadel, Wed Mar 4 12:38:25 2026 +0100 : Merge branch 'main' of https://github.com/teachermarchesan/ps-Thiam-Fadel
+11e3598 - Thiam-Fadel, Wed Mar 4 12:37:50 2026 +0100 : Verifica pratica JS JSON - Thiam Mohamad Fadel
+0bb1eae - Thiam Fadel, Mon Mar 2 11:38:50 2026 +0100 : Cancellata la cartella bin.
+65ebb89 - Thiam Fadel, Mon Mar 2 11:34:50 2026 +0100 : Completato l'eserczio contatore.java
+1c97904 - Thiam Fadel, Mon Mar 2 11:28:18 2026 +0100 : Rimossa la cartella bin.
+a5e9779 - Thiam Fadel, Mon Mar 2 11:27:49 2026 +0100 : Finito l'esercizio download.java
+b47598a - Thiam Fadel, Mon Mar 2 11:13:24 2026 +0100 : Commit
+333622c - Thiam-Fadel, Wed Feb 25 12:49:54 2026 +0100 : Inizio download.java con thread.
+acbeba3 - Thiam-Fadel, Wed Feb 25 12:48:39 2026 +0100 : Completato cronometro.java e inizio download.java
+26926ff - Thiam-Fadel, Wed Feb 25 12:01:59 2026 +0100 : Spostati i progetti in tre cartelle separate.
+7822c1f - Thiam Fadel, Mon Feb 9 11:10:51 2026 +0100 : Aggiunto del CSS al file building-house.html
+53a89ba - Thiam Fadel, Mon Jan 26 11:44:27 2026 +0100 : Completato building-house.html
+2e689a8 - Thiam Fadel, Mon Jan 26 11:35:51 2026 +0100 : Merge branch 'main' of https://github.com/teachermarchesan/ps-Thiam-Fadel
+bbc7576 - Thiam Fadel, Mon Jan 26 11:35:29 2026 +0100 : Versione 3 pokemon-list.html
+ef17865 - Thiam Fadel, Mon Jan 26 11:26:05 2026 +0100 :  Risolto conflict: mantenfo index-v2.html
+5515ad2 - Thiam Fadel, Mon Jan 26 11:24:50 2026 +0100 : Salvo modifiche locali
+14d45d3 - Thiam Fadel, Mon Jan 26 11:11:56 2026 +0100 : Versione 3 di pokemon-list.html
+8756e8b - Thiam-Fadel, Wed Jan 21 12:43:21 2026 +0100 : prima verifica pratica JS - recupero primo quadrimestre.
+c2f70ca - Thiam Fadel, Mon Jan 19 11:29:31 2026 +0100 : Completato l'esercizio sulla pokemon-list.
+6483b50 - Thiam-Fadel, Wed Jan 14 12:35:59 2026 +0100 : Codice di super-hero-squad funzionante
+77a739a - Thiam-Fadel, Wed Jan 14 12:18:11 2026 +0100 : Aggiunto l'esercizio super-hero-squad
+27cfbb8 - Thiam Fadel, Mon Jan 12 11:27:42 2026 +0100 : Aggiunto l'esercizio dynamic-shopping-list
+1002df8 - Thiam Fadel, Mon Dec 15 11:42:36 2025 +0100 : Aggiunta la didascalia dell'indice dell'immagine.
+45847c4 - Thiam-Fadel, Wed Dec 10 12:17:16 2025 +0100 : Completato il primo pezzo di image-gallery
+eb8c449 - Thiam-Fadel, Wed Dec 10 12:09:24 2025 +0100 : Aggiunte le immagini e fatto primo punto
+f918964 - Thiam-Fadel, Wed Dec 10 12:05:20 2025 +0100 : Creata la prima versione di image-gallery
+7ea1860 - Thiam Fadel, Mon Nov 24 11:39:31 2025 +0100 : Accentrato il contenuto e box di input colorata.
+15709a9 - Thiam Fadel, Mon Nov 24 11:23:54 2025 +0100 : .
+f85f938 - Thiam Fadel, Mon Nov 24 11:12:24 2025 +0100 : Aggiunto CSS e aggiunto l'evento Invio.
+00857df - Thiam-Fadel, Wed Nov 19 12:15:08 2025 +0100 : Cambiato il nome in index.html
+ac1fecd - Thiam Fadel, Wed Nov 12 14:13:17 2025 +0100 : Completato la ricerca della parola.
+4f83f01 - Thiam-Fadel, Wed Nov 12 12:53:39 2025 +0100 : Inizio del modo di ricerca per parola.
+3bce6bc - Thiam Fadel, Mon Nov 10 11:30:58 2025 +0100 : Possibilità di salvare con nome la storia.
+65cdc80 - Thiam Fadel, Mon Nov 10 11:27:38 2025 +0100 : Modificato il layout dei pulsanti.
+c5a2a2d - Thiam Fadel, Mon Nov 10 11:02:05 2025 +0100 : Aggiunta crittografia v2
+61ff909 - Thiam Fadel, Fri Nov 7 08:34:15 2025 +0100 : Perfezionata crittografia della storia.
+2470db6 - Thiam-Fadel, Mon Nov 3 10:53:17 2025 +0100 : Aggiunta crittografia
+39bab03 - Thiam-Fadel, Mon Nov 3 10:32:55 2025 +0100 : Versione 2.0 completamente funzionante
+d7846a7 - Thiam-Fadel, Mon Nov 3 10:29:44 2025 +0100 : Versione 2.0
+eb13464 - Thiam-Fadel, Mon Nov 3 10:04:41 2025 +0100 : Modificato il CSS
+5f65c9c - Thiam-Fadel, Thu Oct 30 09:44:38 2025 +0100 : Inserito l'esercizio silly-story-generator
+706a856 - Thiam-Fadel, Thu Oct 23 09:10:26 2025 +0200 : Compleatata la prima parte di first-splash
+455fe92 - Thiam-Fadel, Thu Oct 23 09:01:09 2025 +0200 : Rinominata la cartella
+40d9ebb - Thiam-Fadel, Wed Oct 22 09:46:31 2025 +0200 : Aggiunti i file dell'esercizio Java
+bb433ab - Thiam-Fadel, Wed Oct 22 09:35:02 2025 +0200 : Cartella con tutti gli esercizi dell'anno scorso
+e96753a - Thiam-Fadel, Wed Oct 22 09:17:41 2025 +0200 : Aggiunti gli esercizi dell'anno scorso
+cf733b6 - Thiam-Fadel, Fri Oct 17 09:36:44 2025 +0200 : Remove duplicate header from README.md
+1a94886 - Thiam.Fadel, Fri Oct 17 09:36:08 2025 +0200 : first commit
